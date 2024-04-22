@@ -1,16 +1,16 @@
 Welcome to the vscode-remote-try-php wiki!
 
-Introducation
+# Introducation
 Why? What? How
 
-UML project
+# UML project
 1 Sơ đồ cấu trúc(Stuctural Diagram)
 2 Sơ đồ chi tiết(Behavioral Diagram)(sequence diagram, activity diagram...)
 
-Database:
+# Database:
 6 bước
 
-Analysis
+# Analysis
 1 Thông tin cá nhân (Entit# ## ### **__**y) gồm thuốc tính, trường gì
 2 Quan hệ giữa các thực thể
 3 Xác định các trường khóa của thực thể
